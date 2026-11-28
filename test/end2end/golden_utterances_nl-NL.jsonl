@@ -1,0 +1,4 @@
+{"skill_id":"ovos-skill-nice-to-meet-you-example.emkay-voice","utterance":"hallo emkay","lang":"nl-NL","intent_label":"hello_emkay.intent"}
+{"skill_id":"ovos-skill-nice-to-meet-you-example.emkay-voice","utterance":"hoi emkay","lang":"nl-NL","intent_label":"hello_emkay.intent"}
+{"skill_id":"ovos-skill-nice-to-meet-you-example.emkay-voice","utterance":"hoe heet ik","lang":"nl-NL","intent_label":"what_is_my_name.intent"}
+{"skill_id":"ovos-skill-nice-to-meet-you-example.emkay-voice","utterance":"weet je nog hoe ik heet","lang":"nl-NL","intent_label":"what_is_my_name.intent"}

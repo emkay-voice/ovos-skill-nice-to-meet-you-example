@@ -1,0 +1,4 @@
+{"skill_id":"ovos-skill-nice-to-meet-you-example.emkay-voice","utterance":"olá emkay","lang":"pt-BR","intent_label":"hello_emkay.intent"}
+{"skill_id":"ovos-skill-nice-to-meet-you-example.emkay-voice","utterance":"oi emkay","lang":"pt-BR","intent_label":"hello_emkay.intent"}
+{"skill_id":"ovos-skill-nice-to-meet-you-example.emkay-voice","utterance":"qual é o meu nome","lang":"pt-BR","intent_label":"what_is_my_name.intent"}
+{"skill_id":"ovos-skill-nice-to-meet-you-example.emkay-voice","utterance":"você lembra do meu nome","lang":"pt-BR","intent_label":"what_is_my_name.intent"}

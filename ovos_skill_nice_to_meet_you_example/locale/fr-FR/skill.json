@@ -1,0 +1,8 @@
+{
+  "name": "Nice to meet you",
+  "description": "Asks your name and remembers it.",
+  "examples": [
+    "bonjour emkay",
+    "comment je m'appelle"
+  ]
+}

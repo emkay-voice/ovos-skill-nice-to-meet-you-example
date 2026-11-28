@@ -1,0 +1,4 @@
+{"skill_id":"ovos-skill-nice-to-meet-you-example.emkay-voice","utterance":"hej emkay","lang":"da-DK","intent_label":"hello_emkay.intent"}
+{"skill_id":"ovos-skill-nice-to-meet-you-example.emkay-voice","utterance":"goddag emkay","lang":"da-DK","intent_label":"hello_emkay.intent"}
+{"skill_id":"ovos-skill-nice-to-meet-you-example.emkay-voice","utterance":"hvad hedder jeg","lang":"da-DK","intent_label":"what_is_my_name.intent"}
+{"skill_id":"ovos-skill-nice-to-meet-you-example.emkay-voice","utterance":"kan du huske mit navn","lang":"da-DK","intent_label":"what_is_my_name.intent"}

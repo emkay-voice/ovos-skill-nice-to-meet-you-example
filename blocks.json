@@ -25,14 +25,12 @@
    "blocks": [
     {
      "type": "emkay_when_said",
-     "id": "Kmvir`Vw9:kRv=9++{m]",
      "x": 30,
      "y": 30,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "d^%LMZ^[4mSSP0dG?^By",
         "data": "{\"da-DK\": \"hej emkay\", \"en-US\": \"hello emkay\", \"de-DE\": \"hallo emkay\", \"nl-NL\": \"hallo emkay\", \"fr-FR\": \"bonjour emkay\", \"es-ES\": \"hola emkay\", \"it-IT\": \"ciao emkay\", \"pt-BR\": \"olá emkay\", \"pt-PT\": \"olá emkay\", \"ca-ES\": \"hola emkay\", \"gl-ES\": \"ola emkay\", \"eu-ES\": \"kaixo emkay\"}",
         "fields": {
          "TEXT": "hello"
@@ -40,7 +38,6 @@
         "next": {
          "block": {
           "type": "emkay_sentence",
-          "id": "*y!R|T0yFCU;]cZ./vP!",
           "data": "{\"da-DK\": \"goddag emkay\", \"en-US\": \"hi emkay\", \"de-DE\": \"hi emkay\", \"nl-NL\": \"hoi emkay\", \"fr-FR\": \"salut emkay\", \"es-ES\": \"buenas emkay\", \"it-IT\": \"salve emkay\", \"pt-BR\": \"oi emkay\", \"pt-PT\": \"viva emkay\", \"ca-ES\": \"ei emkay\", \"gl-ES\": \"boas emkay\", \"eu-ES\": \"aupa emkay\"}",
           "fields": {
            "TEXT": "hello"
@@ -52,7 +49,6 @@
       "DO": {
        "block": {
         "type": "emkay_ask",
-        "id": "2D^g1sGEi+56%M7(L[ly",
         "data": "{\"da-DK\": \"Hej! Hvad hedder du?\", \"en-US\": \"Hello! What's your name?\", \"de-DE\": \"Hallo! Wie heißt du?\", \"nl-NL\": \"Hallo! Hoe heet je?\", \"fr-FR\": \"Bonjour ! Comment tu t'appelles ?\", \"es-ES\": \"¡Hola! ¿Cómo te llamas?\", \"it-IT\": \"Ciao! Come ti chiami?\", \"pt-BR\": \"Olá! Como você se chama?\", \"pt-PT\": \"Olá! Como te chamas?\", \"ca-ES\": \"Hola! Com et dius?\", \"gl-ES\": \"Ola! Como te chamas?\", \"eu-ES\": \"Kaixo! Nola duzu izena?\"}",
         "fields": {
          "TEXT": "What's your name?",
@@ -63,12 +59,10 @@
         "next": {
          "block": {
           "type": "emkay_say_one_of",
-          "id": ")DB+w?|}QU[lqOA)=/XP",
           "inputs": {
            "VARIANTS": {
             "block": {
              "type": "emkay_sentence",
-             "id": "Y]`cD_kQQT63plSI1K[I",
              "data": "{\"da-DK\": \"Dejligt at møde dig, {name}!\", \"en-US\": \"Nice to meet you, {name}!\", \"de-DE\": \"Schön, dich kennenzulernen, {name}!\", \"nl-NL\": \"Leuk je te ontmoeten, {name}!\", \"fr-FR\": \"Ravi de te rencontrer, {name} !\", \"es-ES\": \"¡Encantado de conocerte, {name}!\", \"it-IT\": \"Piacere di conoscerti, {name}!\", \"pt-BR\": \"Prazer em te conhecer, {name}!\", \"pt-PT\": \"Muito prazer, {name}!\", \"ca-ES\": \"Encantat de conèixer-te, {name}!\", \"gl-ES\": \"Encantado de coñecerte, {name}!\", \"eu-ES\": \"Pozten naiz zu ezagutzeaz, {name}!\"}",
              "fields": {
               "TEXT": "hello"
@@ -76,7 +70,6 @@
              "next": {
               "block": {
                "type": "emkay_sentence",
-               "id": "Sdk7m.q05IINm=Rj1j0i",
                "data": "{\"da-DK\": \"Hej {name}, sikke et flot navn.\", \"en-US\": \"Hi {name}, what a lovely name.\", \"de-DE\": \"Hallo {name}, was für ein schöner Name.\", \"nl-NL\": \"Hoi {name}, wat een mooie naam.\", \"fr-FR\": \"Salut {name}, quel joli prénom.\", \"es-ES\": \"Hola {name}, qué nombre tan bonito.\", \"it-IT\": \"Ciao {name}, che bel nome.\", \"pt-BR\": \"Oi {name}, que nome lindo.\", \"pt-PT\": \"Olá {name}, que nome tão bonito.\", \"ca-ES\": \"Hola {name}, quin nom més bonic.\", \"gl-ES\": \"Ola {name}, que nome tan bonito.\", \"eu-ES\": \"Kaixo {name}, ze izen polita.\"}",
                "fields": {
                 "TEXT": "hello"
@@ -89,7 +82,6 @@
           "next": {
            "block": {
             "type": "emkay_remember",
-            "id": "7h(KzgG;^H*2vmBFx9Ef",
             "fields": {
              "KEY": "name"
             },
@@ -97,7 +89,6 @@
              "VALUE": {
               "block": {
                "type": "variables_get",
-               "id": "=fb#Qbiix,SC/MQ1R,wC",
                "fields": {
                 "VAR": {
                  "id": "v_name"
@@ -116,14 +107,12 @@
     },
     {
      "type": "emkay_when_said",
-     "id": "0l:e3mF-?wIa;f/c1)kH",
      "x": 30,
      "y": 330,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "WCldTv#eFP4I^]vQ6V2l",
         "data": "{\"da-DK\": \"hvad hedder jeg\", \"en-US\": \"what is my name\", \"de-DE\": \"wie heiße ich\", \"nl-NL\": \"hoe heet ik\", \"fr-FR\": \"comment je m'appelle\", \"es-ES\": \"cómo me llamo\", \"it-IT\": \"come mi chiamo\", \"pt-BR\": \"qual é o meu nome\", \"pt-PT\": \"como me chamo\", \"ca-ES\": \"com em dic\", \"gl-ES\": \"como me chamo\", \"eu-ES\": \"nola dut izena\"}",
         "fields": {
          "TEXT": "hello"
@@ -131,7 +120,6 @@
         "next": {
          "block": {
           "type": "emkay_sentence",
-          "id": "i%8i6(PCtMWWlQxs,~)_",
           "data": "{\"da-DK\": \"kan du huske mit navn\", \"en-US\": \"do you remember my name\", \"de-DE\": \"weißt du noch, wie ich heiße\", \"nl-NL\": \"weet je nog hoe ik heet\", \"fr-FR\": \"tu te souviens de mon prénom\", \"es-ES\": \"te acuerdas de mi nombre\", \"it-IT\": \"ti ricordi il mio nome\", \"pt-BR\": \"você lembra do meu nome\", \"pt-PT\": \"lembras-te do meu nome\", \"ca-ES\": \"te'n recordes del meu nom\", \"gl-ES\": \"lembras o meu nome\", \"eu-ES\": \"gogoratzen duzu nire izena\"}",
           "fields": {
            "TEXT": "hello"
@@ -143,7 +131,6 @@
       "DO": {
        "block": {
         "type": "variables_set",
-        "id": "NFCV8lI$[i3yF?J[C2os",
         "fields": {
          "VAR": {
           "id": "v_name"
@@ -153,7 +140,6 @@
          "VALUE": {
           "block": {
            "type": "emkay_recall",
-           "id": "Ao}a8?iB_0Yy/x^r=Bau",
            "fields": {
             "KEY": "name"
            }
@@ -163,7 +149,6 @@
         "next": {
          "block": {
           "type": "controls_if",
-          "id": "o0^oPX]4Crg9v~vE_F4o",
           "extraState": {
            "hasElse": true
           },
@@ -171,7 +156,6 @@
            "IF0": {
             "block": {
              "type": "variables_get",
-             "id": "RCba3HK7$z4D%Fs]T{Or",
              "fields": {
               "VAR": {
                "id": "v_name"
@@ -182,7 +166,6 @@
            "DO0": {
             "block": {
              "type": "emkay_say",
-             "id": "rcL1H6os|MxmcN1GE~Go",
              "data": "{\"da-DK\": \"Du hedder {name}.\", \"en-US\": \"Your name is {name}.\", \"de-DE\": \"Du heißt {name}.\", \"nl-NL\": \"Je heet {name}.\", \"fr-FR\": \"Tu t'appelles {name}.\", \"es-ES\": \"Te llamas {name}.\", \"it-IT\": \"Ti chiami {name}.\", \"pt-BR\": \"Seu nome é {name}.\", \"pt-PT\": \"Chamas-te {name}.\", \"ca-ES\": \"Et dius {name}.\", \"gl-ES\": \"Chámaste {name}.\", \"eu-ES\": \"Zure izena {name} da.\"}",
              "fields": {
               "TEXT": "Hello!"
@@ -192,7 +175,6 @@
            "ELSE": {
             "block": {
              "type": "emkay_say",
-             "id": "0)o^RPNjx|XZLk8}JjG}",
              "data": "{\"da-DK\": \"Det ved jeg ikke endnu. Sig hej til mig!\", \"en-US\": \"I don't know yet. Say hello to me!\", \"de-DE\": \"Das weiß ich noch nicht. Sag Hallo zu mir!\", \"nl-NL\": \"Dat weet ik nog niet. Zeg hallo tegen me!\", \"fr-FR\": \"Je ne sais pas encore. Dis-moi bonjour !\", \"es-ES\": \"Todavía no lo sé. ¡Salúdame!\", \"it-IT\": \"Non lo so ancora. Salutami!\", \"pt-BR\": \"Ainda não sei. Diga olá para mim!\", \"pt-PT\": \"Ainda não sei. Diz-me olá!\", \"ca-ES\": \"Encara no ho sé. Saluda'm!\", \"gl-ES\": \"Aínda non o sei. Salúdame!\", \"eu-ES\": \"Ez dakit oraindik. Agur iezadazu!\"}",
              "fields": {
               "TEXT": "Hello!"

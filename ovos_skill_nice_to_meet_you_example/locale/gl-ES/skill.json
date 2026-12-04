@@ -4,5 +4,6 @@
   "examples": [
     "ola emkay",
     "como me chamo"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-nice-to-meet-you-example/main/icon.png"
 }

@@ -83,7 +83,8 @@
            "block": {
             "type": "emkay_remember",
             "fields": {
-             "KEY": "name"
+             "KEY": "name",
+             "WHERE": "everywhere"
             },
             "inputs": {
              "VALUE": {
@@ -141,7 +142,8 @@
           "block": {
            "type": "emkay_recall",
            "fields": {
-            "KEY": "name"
+            "KEY": "name",
+            "WHERE": "everywhere"
            }
           }
          }

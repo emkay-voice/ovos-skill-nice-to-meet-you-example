@@ -4,15 +4,16 @@ from ovos_workshop.decorators import intent_handler
 from ovos_workshop.skills import OVOSSkill
 
 
-def _remember(skill, value, name):
-    """Remember something as a name – in the skill's settings, so it's there tomorrow too."""
-    skill.settings[name] = value
+def _remember(skill, value, name, where):
+    """Remember something as a name – in the skill's settings, so it's there tomorrow too.
+    With My Emkay the skill's settings follow you to all your Emkays; a name that starts with "__" stays here."""
+    skill.settings[("__" + name) if where == "here" else name] = value
     skill.settings.store()
 
 
-def _recall(skill, name):
-    """What the skill remembers as name – "" when nothing."""
-    return skill.settings.get(name, "")
+def _recall(skill, name, where):
+    """What the skill remembers as name – "" when nothing. "__" first: only on this device."""
+    return skill.settings.get(("__" + name) if where == "here" else name, "")
 
 
 class NiceToMeetYouSkill(OVOSSkill):
@@ -24,11 +25,11 @@ class NiceToMeetYouSkill(OVOSSkill):
     def handle_hello_emkay(self, message):
         self.name_ = self.get_response("ask_1") or ""
         self.speak_dialog("say_1", {"name": self.name_})
-        _remember(self, self.name_, "name")
+        _remember(self, self.name_, "name", "everywhere")
 
     @intent_handler("what_is_my_name.intent")
     def handle_what_is_my_name(self, message):
-        self.name_ = _recall(self, "name")
+        self.name_ = _recall(self, "name", "everywhere")
         if self.name_:
             self.speak_dialog("say_2", {"name": self.name_})
         else:

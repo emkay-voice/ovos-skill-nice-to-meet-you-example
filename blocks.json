@@ -81,18 +81,52 @@
           },
           "next": {
            "block": {
-            "type": "emkay_remember",
+            "type": "emkay_face_expression",
             "fields": {
-             "KEY": "name",
-             "WHERE": "everywhere"
+             "NAME": "happy"
             },
             "inputs": {
-             "VALUE": {
-              "block": {
-               "type": "variables_get",
+             "SECS": {
+              "shadow": {
+               "type": "math_number",
                "fields": {
-                "VAR": {
-                 "id": "v_name"
+                "NUM": 2
+               }
+              }
+             }
+            },
+            "next": {
+             "block": {
+              "type": "emkay_page",
+              "inputs": {
+               "PARTS": {
+                "block": {
+                 "type": "emkay_page_heading",
+                 "data": "{\"en-US\": \"Hi {name}! 👋\", \"da-DK\": \"Hej {name}! 👋\", \"de-DE\": \"Hallo {name}! 👋\", \"nl-NL\": \"Hoi {name}! 👋\", \"fr-FR\": \"Salut {name} ! 👋\", \"es-ES\": \"¡Hola, {name}! 👋\", \"it-IT\": \"Ciao {name}! 👋\", \"pt-BR\": \"Oi, {name}! 👋\", \"pt-PT\": \"Olá, {name}! 👋\", \"ca-ES\": \"Hola, {name}! 👋\", \"gl-ES\": \"Ola, {name}! 👋\", \"eu-ES\": \"Kaixo, {name}! 👋\"}",
+                 "fields": {
+                  "TEXT": "Hi {name}! 👋"
+                 }
+                }
+               }
+              },
+              "next": {
+               "block": {
+                "type": "emkay_remember",
+                "fields": {
+                 "KEY": "name",
+                 "WHERE": "everywhere"
+                },
+                "inputs": {
+                 "VALUE": {
+                  "block": {
+                   "type": "variables_get",
+                   "fields": {
+                    "VAR": {
+                     "id": "v_name"
+                    }
+                   }
+                  }
+                 }
                 }
                }
               }
@@ -171,6 +205,24 @@
              "data": "{\"da-DK\": \"Du hedder {name}.\", \"en-US\": \"Your name is {name}.\", \"de-DE\": \"Du heißt {name}.\", \"nl-NL\": \"Je heet {name}.\", \"fr-FR\": \"Tu t'appelles {name}.\", \"es-ES\": \"Te llamas {name}.\", \"it-IT\": \"Ti chiami {name}.\", \"pt-BR\": \"Seu nome é {name}.\", \"pt-PT\": \"Chamas-te {name}.\", \"ca-ES\": \"Et dius {name}.\", \"gl-ES\": \"Chámaste {name}.\", \"eu-ES\": \"Zure izena {name} da.\"}",
              "fields": {
               "TEXT": "Hello!"
+             },
+             "next": {
+              "block": {
+               "type": "emkay_face_expression",
+               "fields": {
+                "NAME": "proud"
+               },
+               "inputs": {
+                "SECS": {
+                 "shadow": {
+                  "type": "math_number",
+                  "fields": {
+                   "NUM": 2
+                  }
+                 }
+                }
+               }
+              }
              }
             }
            },
@@ -180,6 +232,24 @@
              "data": "{\"da-DK\": \"Det ved jeg ikke endnu. Sig hej til mig!\", \"en-US\": \"I don't know yet. Say hello to me!\", \"de-DE\": \"Das weiß ich noch nicht. Sag Hallo zu mir!\", \"nl-NL\": \"Dat weet ik nog niet. Zeg hallo tegen me!\", \"fr-FR\": \"Je ne sais pas encore. Dis-moi bonjour !\", \"es-ES\": \"Todavía no lo sé. ¡Salúdame!\", \"it-IT\": \"Non lo so ancora. Salutami!\", \"pt-BR\": \"Ainda não sei. Diga olá para mim!\", \"pt-PT\": \"Ainda não sei. Diz-me olá!\", \"ca-ES\": \"Encara no ho sé. Saluda'm!\", \"gl-ES\": \"Aínda non o sei. Salúdame!\", \"eu-ES\": \"Ez dakit oraindik. Agur iezadazu!\"}",
              "fields": {
               "TEXT": "Hello!"
+             },
+             "next": {
+              "block": {
+               "type": "emkay_face_expression",
+               "fields": {
+                "NAME": "shy"
+               },
+               "inputs": {
+                "SECS": {
+                 "shadow": {
+                  "type": "math_number",
+                  "fields": {
+                   "NUM": 2
+                  }
+                 }
+                }
+               }
+              }
              }
             }
            }
